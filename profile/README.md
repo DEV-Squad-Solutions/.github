@@ -158,11 +158,24 @@ If you're interested in collaborating with **DEV Squad Solutions**, feel free to
 
 **DEV Squad Solutions**
 
-📧 Email: `ahmed.taher.salah.1@gmail.com`
+📧 Email: `devsquadsolutions@gmail.com`  
+📱 Phone: `0114 3788004`
 
-🌐 GitHub: [DEV Squad Solutions](https://github.com/DEV-Squad-Solutions)
+🌐 Website: [dev-squad-orpin.vercel.app](https://dev-squad-orpin.vercel.app/)  
+💼 LinkedIn: [DEV Squad Solutions](https://www.linkedin.com/company/dev-squad-solutions/)  
+🐙 GitHub: [DEV Squad Solutions](https://github.com/DEV-Squad-Solutions)
 
 ---
+
+## ⭐ Support Our Work
+
+If you find one of our projects useful:
+
+**⭐ Star the repository**  
+**🍴 Fork it**  
+**🐛 Report issues**  
+**💡 Suggest improvements**  
+**🤝 Contribute**
 
 ## ⭐ Support Our Work
 
